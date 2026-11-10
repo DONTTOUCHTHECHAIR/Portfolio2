@@ -32,7 +32,7 @@ export function Hero() {
               <p className="text-lg text-slate-600">
                 Hi, my name is
               </p>
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent pb-4">
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-blue-600 pb-4">
                 James Carnegie
               </h1>
             </div>
@@ -40,9 +40,19 @@ export function Hero() {
               Software Engineer
             </p>
           </div>
+          
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-500">
+            <span className="font-medium text-slate-700">
+              B.S. Computer Science
+            </span>
+            <span className="text-slate-300">|</span>
+            <span>University of Central Florida</span>
+            <span className="text-slate-300">|</span>
+            <span>Class of 2028</span>
+          </div>
 
           <p className="text-lg text-slate-600 leading-relaxed max-w-2xl">
-            I'm a student, studying and trying to prepare for my future in machine learnng and systems engineering.
+            I'm a student, studying and trying to prepare for my future in machine learning and systems engineering.
           </p>
 
           <div className="flex flex-wrap gap-4">

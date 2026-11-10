@@ -5,6 +5,20 @@ import { Calendar, MapPin, ExternalLink, Download } from 'lucide-react';
 const experiences = [
   {
     id: 1,
+    title: "Freelance Software Engineer",
+    company: "Self-Employed",
+    location: "Remote",
+    period: "Feb 2026 - Present",
+    description: "Worked on various freelance projects, including web development, setting up email servers, and creating custom software solutions.",
+    achievements: [
+      "Designed websites for customers using Figma, React, Node, and Tailwind on Cloudflare Pages",
+      "Setup static websites in under 24 hours for customers",
+      "Configured email servers using Cloudflare Workers and setup email forwarding"
+
+    ]
+  },
+  {
+    id: 2,
     title: "Software Engineering Intern",
     company: "Mosaic Automation",
     location: "Remote",
@@ -17,7 +31,7 @@ const experiences = [
     ]
   },
   {
-    id: 2,
+    id: 3,
     title: "Volunteer Instructor",
     company: "Computer Science Volunteering Organization",
     location: "Sarasota, FL",
@@ -27,20 +41,7 @@ const experiences = [
       "Taught classes of 10+ students on computer literacy and programming fundamentals",
       "Worked with a team of 5 to create lesson plans and pass down the club to future volunteers"
     ]
-  },
-  /*{
-    id: 3,
-    title: "Teaching Assistant - Data Structures",
-    company: "University Computer Science Department",
-    location: "On Campus",
-    period: "Sep 2024 - Dec 2024",
-    description: "Assisted students in understanding fundamental data structures and algorithms. Held office hours, graded assignments, and created supplementary learning materials.",
-    achievements: [
-      "Supported 50+ students in mastering complex concepts",
-      "Designed interactive coding exercises and tutorials",
-      "Received 4.8/5.0 student feedback rating"
-    ]
-  }*/
+  }
 ];
 
 export function Experience() {
