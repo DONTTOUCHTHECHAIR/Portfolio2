@@ -10,5 +10,12 @@ if (redirect) {
 }
 
 export default function App() {
-  return <div>App works</div>;
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Routes>
+        <Route path="/" element={<Portfolio />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
