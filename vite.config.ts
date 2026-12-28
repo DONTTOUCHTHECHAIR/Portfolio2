@@ -14,5 +14,5 @@ export default defineConfig({
     },
   },
   assetsInclude: ['**/*.svg', '**/*.csv'],
-  base: process.env.DEPLOY_TARGET === 'github' ? '/Portfolio2/' : '/',
+  base: '/',
 })
