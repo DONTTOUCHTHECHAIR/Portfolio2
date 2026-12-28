@@ -25,10 +25,10 @@ const projects = [
   {
     id: 3,
     title: "Training Job Manager",
-    description: "A web-based platform designed to manage machine learning training jobs through a queue and worker system.",
+    description: "A web-based platform designed to manage machine learning training jobs through a queue and worker system. No backend demo availabale as it uses AWS credits.",
     tags: ["Full Stack", "AWS", "Docker", "Production", "FastAPI", "Vercel"],
     github: "https://github.com/DONTTOUCHTHECHAIR/Training-Job-Manager",
-    //demo: "#",
+    demo: "https://training-job-manager.jamescarnegie.dev",
     period: "Jul 2025"
   },
   {
